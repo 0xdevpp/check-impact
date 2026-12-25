@@ -1,52 +1,54 @@
+**English** · [Italiano](README.it.md)
+
 # Check Impact
 
-**Scacchi 2D puliti, con l'impatto di un picchiaduro arcade.** Demo gratuita per Windows.
+**Clean 2D chess with the impact of an arcade fighting game.** Free demo for Windows.
 
-### [Scarica la demo per Windows](https://github.com/0xdevpp/check-impact/releases/latest/download/CheckImpact-demo-windows.zip)
+### [Download the demo for Windows](https://github.com/0xdevpp/check-impact/releases/latest/download/CheckImpact-demo-windows.zip)
 
-115 MB, Windows 10/11 a 64 bit, nessuna installazione.
+115 MB, 64-bit Windows 10/11, nothing to install. In English, Italian, German and French.
 
-![Partita contro il bot](partita.png)
+![A match against the bot](partita.png)
 
-| Scacco matto | Forchetta | Menu |
+| Checkmate | Fork | Menu |
 |---|---|---|
-| ![Scacco matto](scacco-matto.png) | ![Forchetta](forchetta.png) | ![Menu](menu.png) |
+| ![Checkmate](scacco-matto.png) | ![Fork](forchetta.png) | ![Menu](menu.png) |
 
-### Game Review con Stockfish
+### Game Review with Stockfish
 ![Game Review](game-review.png)
 
-Precisione dei due giocatori, grafico del vantaggio, voto di ogni mossa e mossa migliore con la freccia verde.
+Accuracy of both players, advantage graph, a grade for every move, and the best move as a green arrow.
 
-## Come si avvia
-1. Estrai tutto lo zip in una cartella dal percorso corto, per esempio `C:\Giochi\CheckImpact`.
-2. Apri `CheckImpact.exe`.
+## How to run it
+1. Extract the whole zip into a folder with a short path, for example `C:\Games\CheckImpact`.
+2. Open `CheckImpact.exe`.
+3. The game starts in English. To change the language, open **SETTINGS**.
 
-Il gioco non ha una firma digitale, quindi Windows può mostrare l'avviso SmartScreen. Se lo hai scaricato da questa
-pagina, scegli **Ulteriori informazioni** e poi **Esegui comunque**.
+The game has no digital signature, so Windows may show a SmartScreen warning. If you downloaded it from this page,
+choose **More info** and then **Run anyway**.
 
-## Cosa c'è nella demo
-- **Vs Bot**, da principiante a esperto.
-- **Storia**: 5 boss con regole speciali.
-- **2 giocatori** sullo stesso computer.
-- Fermo immagine, slow motion, crepe e callout per catture, scacchi, forchette e inchiodature.
-- **Game Review** a fine partita, con Stockfish 19 già incluso.
-- **Frecce e caselle segnate** col tasto destro.
-- **Annulla mossa** permesso o vietato, a scelta prima di iniziare.
-- **Schermo** intero, finestra o senza bordi, dalle Impostazioni.
-- **Effetti** pieni, ridotti o spenti, dalle Impostazioni.
-- Un giudizio su ogni tua mossa: `!!` `!` `?!` `?` `??`
+## What is in the demo
+- **Vs Bot**, from beginner to grandmaster.
+- **Story**: 5 bosses with special rules.
+- **2 players** on the same computer.
+- Freeze frames, slow motion, cracks and callouts for captures, checks, forks and pins.
+- **Game Review** after every game, with Stockfish 19 included.
+- **Arrows and marked squares** with the right mouse button.
+- **Take back** allowed or forbidden: you choose before the game.
+- **Language**, **screen** (full, window or borderless) and **effects** (full, reduced or none) in Settings.
+- A verdict on each of your moves: `!!` `!` `?!` `?` `??`
 
-La modalità **Online** richiede un server, che non è incluso nella demo.
+The **Online** mode needs a server, which is not part of the demo.
 
-## Comandi
-- **Muovere**: clic o trascinamento. Durante il turno dell'avversario puoi preparare la mossa: tasto destro per annullarla.
-- **Frecce**: trascina col tasto destro. Clic destro su una casa per segnarla. Lo stesso gesto le toglie, un clic sinistro le toglie tutte. Shift, Ctrl e Alt cambiano colore.
-- **Game Review**: tasti freccia, pulsanti, oppure clic sulle mosse o sul grafico.
+## Controls
+- **Move**: click or drag. During your opponent's turn you can queue a move: right click cancels it.
+- **Arrows**: drag with the right button. Right click a square to mark it. The same gesture removes them, a left click removes them all. Shift, Ctrl and Alt change the color.
+- **Game Review**: arrow keys, buttons, or click the moves or the graph.
 
-## Crediti
-- Pezzi: grafica di un altro gioco, usata con il permesso dell'autore.
-- Font, effetti e suoni: originali, creati per Check Impact.
-- [Stockfish 19](https://stockfishchess.org), motore libero con licenza GPL-3.0: incluso non modificato, con licenza e autori nella sua cartella ([codice sorgente](https://github.com/official-stockfish/Stockfish/tree/sf_19)).
-- Realizzato con Unity 6. Caratteri di riserva: Liberation Sans (SIL Open Font License).
+## Credits
+- Pieces: art from another game, used with its author's permission.
+- Font, effects and sounds: original, made for Check Impact.
+- [Stockfish 19](https://stockfishchess.org), a free engine under the GPL-3.0 license: included unmodified, with its license and authors in its folder ([source code](https://github.com/official-stockfish/Stockfish/tree/sf_19)).
+- Made with Unity 6. Fallback characters: Liberation Sans (SIL Open Font License).
 
-Questa pagina contiene solo la demo, non il codice sorgente.
+This page holds only the demo, not the source code.

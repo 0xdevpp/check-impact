@@ -30,6 +30,8 @@ pagina, scegli **Ulteriori informazioni** e poi **Esegui comunque**.
 ## Cosa c'è nella demo
 - **Vs Bot**, da principiante a gran maestro.
 - **Online**: crea una stanza e manda il codice di 5 lettere a un amico, ovunque sia, oppure gioca una partita rapida. Niente da configurare.
+- **Nome ed ELO**: parti da 400 e dopo 3 partite di piazzamento il gioco calcola il tuo livello vero. Gli amici lo vedono online.
+- **Titoli** da mostrare accanto al nome: **GM** in argento a 2500 ELO, e uno segreto per chi finisce la Storia.
 - **Storia**: 5 boss con regole speciali.
 - **2 giocatori** sullo stesso computer.
 - Fermo immagine, slow motion, crepe e callout per catture, scacchi, forchette e inchiodature.

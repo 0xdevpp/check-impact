@@ -30,6 +30,8 @@ choose **More info** and then **Run anyway**.
 ## What is in the demo
 - **Vs Bot**, from beginner to grandmaster.
 - **Online**: create a room and send the 5-letter code to a friend anywhere, or play a quick match. Nothing to set up.
+- **Your name and ELO**: you start at 400, and after 3 placement games the game works out your real rating. Friends see it online.
+- **Titles** to show next to your name: silver **GM** at 2500 ELO, and a secret one for those who finish the story.
 - **Story**: 5 bosses with special rules.
 - **2 players** on the same computer.
 - Freeze frames, slow motion, cracks and callouts for captures, checks, forks and pins.

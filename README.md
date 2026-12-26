@@ -29,6 +29,7 @@ choose **More info** and then **Run anyway**.
 
 ## What is in the demo
 - **Vs Bot**, from beginner to grandmaster.
+- **Online**: create a room and send the 5-letter code to a friend anywhere, or play a quick match. Nothing to set up.
 - **Story**: 5 bosses with special rules.
 - **2 players** on the same computer.
 - Freeze frames, slow motion, cracks and callouts for captures, checks, forks and pins.
@@ -38,7 +39,7 @@ choose **More info** and then **Run anyway**.
 - **Language**, **screen** (full, window or borderless) and **effects** (full, reduced or none) in Settings.
 - A verdict on each of your moves: `!!` `!` `?!` `?` `??`
 
-The **Online** mode needs a server, which is not part of the demo.
+Online moves travel through a free public message service (MQTT): your name and moves are not private.
 
 ## Controls
 - **Move**: click or drag. During your opponent's turn you can queue a move: right click cancels it.

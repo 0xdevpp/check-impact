@@ -29,6 +29,7 @@ pagina, scegli **Ulteriori informazioni** e poi **Esegui comunque**.
 
 ## Cosa c'è nella demo
 - **Vs Bot**, da principiante a gran maestro.
+- **Online**: crea una stanza e manda il codice di 5 lettere a un amico, ovunque sia, oppure gioca una partita rapida. Niente da configurare.
 - **Storia**: 5 boss con regole speciali.
 - **2 giocatori** sullo stesso computer.
 - Fermo immagine, slow motion, crepe e callout per catture, scacchi, forchette e inchiodature.
@@ -38,7 +39,7 @@ pagina, scegli **Ulteriori informazioni** e poi **Esegui comunque**.
 - **Lingua**, **schermo** (intero, finestra o senza bordi) ed **effetti** (pieni, ridotti o spenti) dalle Impostazioni.
 - Un giudizio su ogni tua mossa: `!!` `!` `?!` `?` `??`
 
-La modalità **Online** richiede un server, che non è incluso nella demo.
+Le mosse online passano da un servizio di messaggi pubblico e gratuito (MQTT): nome e mosse non sono privati.
 
 ## Comandi
 - **Muovere**: clic o trascinamento. Durante il turno dell'avversario puoi preparare la mossa: tasto destro per annullarla.
